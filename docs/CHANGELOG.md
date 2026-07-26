@@ -3,6 +3,12 @@ JSON (C) Black Rook Software
 by Matt Tropiano et al. (see AUTHORS.txt)
 
 
+Changed in 1.4.2
+----------------
+
+- `Fixed` JSON would not convert numeric/boolean fields to Strings (trivial conversion).
+
+
 Changed in 1.4.1
 ----------------
 

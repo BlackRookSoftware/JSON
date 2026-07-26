@@ -865,6 +865,8 @@ public class JSONObject
 			return (T)Double.valueOf(getDouble());
 		else if (clazz == Double.class)
 			return clazz.cast(getDouble());
+		else if (clazz == String.class)
+			return clazz.cast(getString());
 		
 		return null;
 	}
@@ -1036,6 +1038,8 @@ public class JSONObject
 					return (T)Boolean.valueOf(jsonObject.getBoolean());
 				else if (type == Boolean.class)
 					return type.cast(jsonObject.getBoolean());
+				else if (type == String.class)
+					return type.cast(jsonObject.getString());
 				else if (type == Object.class)
 					return type.cast(jsonObject.getBoolean());
 				else
@@ -1072,6 +1076,8 @@ public class JSONObject
 					return (T)Double.valueOf(jsonObject.getDouble());
 				else if (type == Double.class)
 					return type.cast(jsonObject.getDouble());
+				else if (type == String.class)
+					return type.cast(jsonObject.getString());
 				else if (type == Object.class)
 				{
 					if ((double)jsonObject.getLong() == jsonObject.getDouble())

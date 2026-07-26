@@ -7,7 +7,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.blackrooksoftware</groupId>
 	<artifactId>json</artifactId>
-	<version>1.4.1</version>
+	<version>1.4.2</version>
 	<name>JSON</name>
 	<description>This library contains classes for converting Objects to and from JavaScript Object Notation.</description>
 	<url>https://blackrooksoftware.github.io/JSON/</url>
